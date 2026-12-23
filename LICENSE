@@ -1,0 +1,26 @@
+ARHNNS LICENCE TERMS
+Copyright (c) 2026 Elvin (https://github.com/zrvee). All rights reserved.
+
+YOU MAY, free of charge:
+1. Download and install arhnns for your own personal study.
+2. Share the LINK to the official repository: https://github.com/zrvee/arhnns
+
+YOU MAY NOT, without written permission from Elvin:
+1. Re-upload or redistribute copies of the files anywhere else.
+2. Sell the files or use them for any commercial purpose.
+3. Claim to be the author, or remove any name, credit or watermark.
+4. Distribute modified versions, or reuse the Paracelsus character.
+
+These terms do not limit any rights granted by law or by the GitHub Terms of
+Service, and they do not apply to the third-party material listed below.
+
+THIRD-PARTY MATERIAL (remains under its own licence):
+- assets/unsur-1-20.csv: derived from Periodic-Table-JSON by Bowserinator and
+  contributors, CC BY-SA 3.0. Reduced to atomic number, symbol and English name
+  for elements 1-20. See assets/unsur-1-20-KREDIT.md.
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+arhnns is an independent work. It is not affiliated with or endorsed by
+Cambridge University Press & Assessment or Anthropic. The Cambridge name and the
+9701 syllabus code are used for reference only. Provided "as is", without
+warranty of any kind. Not medical advice.
