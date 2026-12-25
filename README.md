@@ -1,6 +1,6 @@
 # arhnns: learn chemistry with Paracelsus
 
-<img src="paracelsus-public-2.webp" alt="Paracelsus, the arhnns character" width="320">
+<img src="paracelsus-readme.webp" alt="Paracelsus, the arhnns character" width="320">
 
 A skill for [Claude](https://claude.ai) that helps complete beginners **read and draw the language of chemistry**, with a biomedical focus. arhnns explains where every number, symbol and formula comes from before using it, so nothing appears out of nowhere. Explanations start from things you have already seen, such as sugar disappearing in tea, and only then go down to the atoms.
 
