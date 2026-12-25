@@ -4,7 +4,7 @@
 
 A skill for [Claude](https://claude.ai) that helps complete beginners **read and draw the language of chemistry**, with a biomedical focus. arhnns explains where every number, symbol and formula comes from before using it, so nothing appears out of nowhere. Explanations start from things you have already seen, such as sugar disappearing in tea, and only then go down to the atoms.
 
-**Version:** 1.2.4, public edition · **Created by:** Elvin · **Teaching language:** Indonesian, with English buttons
+**Version:** 1.2.5, public edition · **Created by:** Elvin · **Teaching language:** Indonesian, with English buttons
 
 ## What's inside
 - **Investigate:** uncover the how and why, in five stages
@@ -19,7 +19,7 @@ A skill for [Claude](https://claude.ai) that helps complete beginners **read and
 Paracelsus is calm, but he only does chemistry. Ask him about football and he will tell you off, in rather blunt Indonesian slang.
 
 ## Installation
-1. Download `Arhnns-1.2.4-public.zip` from this page. **Do not unzip it.**
+1. Download `Arhnns-1.2.5-public.zip` from this page. **Do not unzip it.**
 2. On claude.ai, open **Settings > Capabilities** and turn on **Code execution and file creation**.
 3. Open **Customize > Skills** (or **Plugins**), click **+** or **Add**, and upload the ZIP.
 4. Start a new chat and type `/arhnns`.
@@ -37,5 +37,5 @@ Usage limits and available models depend on your own Claude plan. The menu pictu
 Fingerprint of the official file (SHA-256):
 
 ```
-402f5b8c787d4e6e52993155f731cae51f4edfa58d31a203acabd559b26e9772
+ed42f41db43ade6c3eaabba84f5d4b1989a6f4514ef7c06aaa69090c591f4032
 ```
